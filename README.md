@@ -1,4 +1,5 @@
-<h1 align="center">LostGit Solutions</h1>
+![LostGit Solutions](./header.svg)
+
 <p align="center">We build web apps for businesses and creative tools for brands.</p>
 <p align="center"><a href="https://lostgit.com"><strong>Visit LostGit</strong></a> &nbsp; · &nbsp; <a href="https://creative.lostgit.com">Explore our creative work</a> &nbsp; · &nbsp; <a href="https://github.com/lostgitdevs/creative.lostgit.com">Browse the code</a></p>
 
