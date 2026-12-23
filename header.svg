@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 180" width="960" height="180">
+<title>LostGit Solutions</title>
+<defs><linearGradient id="blue" x2="1" y2="1"><stop stop-color="#07efff"/><stop offset="1" stop-color="#164bff"/></linearGradient><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.2" fill="#519ffc" opacity=".35"/></pattern></defs>
+<rect width="960" height="180" rx="16" fill="#04091c"/>
+<path fill="url(#dots)" d="M605 0H946Q960 0 960 16V164Q960 180 946 180H605Z"/>
+<g fill="none" stroke="url(#blue)" stroke-width="4"><path d="M615 150H713L833 30H963M690 174H766L883 57H960M673 95H722L795 22"/></g>
+<g fill="#06deff"><circle cx="615" cy="150" r="7"/><circle cx="673" cy="95" r="7"/><circle cx="795" cy="22" r="7"/></g>
+<text x="46" y="111" font-family="Arial,Helvetica,sans-serif" font-size="64" font-weight="700" letter-spacing="-2" fill="white">LostGit <tspan fill="#35d9ff">Solutions</tspan></text></svg>
